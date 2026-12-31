@@ -30,7 +30,6 @@ LightGBM was chosen on an earlier 8-week validation period.
 - Cancellation matching is approximate
 - The Christmas closure week appears as zero demand
 - Some products need very large buffers
-- Next: two years of data (Online Retail II)
 
 ## How to run
 Download the dataset, open the notebook in Colab, upload `Online Retail.xlsx`, and run all cells.
